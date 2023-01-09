@@ -1,8 +1,9 @@
 Welcome to the Practical-Micromechanics wiki!
 
-Code to make gif from progressive damage output:
+Code to make gif from progressive damage output attached
 
-% -- Written by Mathew Schey, U Mass Lowell student, Dec. 2021
+
+`% -- Written by Mathew Schey, U Mass Lowell student, Dec. 2021
 h = figure;
 axis tight manual % this ensures that getframe() returns a consistent size
 filename = 'failure.gif';
@@ -25,4 +26,4 @@ for n = 1:size(a,1)
 end
  
 fclose('all');
-
+`
